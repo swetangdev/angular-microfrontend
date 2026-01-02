@@ -1,0 +1,44 @@
+<div style="padding: 20px">
+  <h1>Shell Application - Home</h1>
+  <p>
+    Welcome to the Shell application. This is where we manage our todo items.
+  </p>
+
+  <div style="margin: 20px 0">
+    <h2>Todo Items in Shell ({{ todoList.length }})</h2>
+    <ul style="list-style: none; padding: 0">
+      @for (todo of todoList; track todo.id) {
+        <li
+          style="
+            padding: 10px;
+            margin: 5px 0;
+            background: #f0f0f0;
+            border-radius: 5px;
+          "
+        >
+          <strong>{{ todo.title }}</strong> -
+          <span [style.color]="todo.completed ? 'green' : 'orange'">
+            {{ todo.completed ? "✓ Completed" : "○ Pending" }}
+          </span>
+        </li>
+      }
+    </ul>
+  </div>
+
+  <div
+    style="
+      margin-top: 30px;
+      padding: 20px;
+      background: #e3f2fd;
+      border-radius: 8px;
+    "
+  >
+    <p style="font-size: 16px; margin-bottom: 15px">
+      <strong
+        >Click the button below to view these todos in the Todo
+        MicroFrontend:</strong
+      >
+    </p>
+    <a routerLink="/todo" class="todo-link"> Open Todo App → </a>
+  </div>
+</div>

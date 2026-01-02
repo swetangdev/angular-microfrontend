@@ -1,0 +1,14 @@
+# Ignore build outputs
+dist/
+node_modules/
+
+# Ignore Angular cache
+.angular/
+
+# Ignore federation artifacts
+*.remoteEntry.json
+
+.angular
+package-lock.json
+coverage
+reports

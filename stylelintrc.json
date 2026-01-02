@@ -1,0 +1,25 @@
+{
+  "extends": "stylelint-config-recommended-scss",
+  "rules": {
+    "declaration-no-important": true,
+    "no-descending-specificity": null,
+    "no-empty-source": null,
+    "selector-pseudo-element-no-unknown": [
+      true,
+      {
+        "ignorePseudoElements": ["ng-deep"]
+      }
+    ],
+    "selector-type-no-unknown": null,
+    "selector-max-id": 1,
+    "color-named": "never",
+    "unit-disallowed-list": ["em"],
+    "value-no-vendor-prefix": true,
+    "selector-attribute-operator-disallowed-list": ["#"],
+    "shorthand-property-no-redundant-values": true,
+    "font-weight-notation": "numeric",
+    "function-url-quotes": "always",
+    "length-zero-no-unit": true,
+    "scss/at-extend-no-missing-placeholder": null
+  }
+}

@@ -1,0 +1,7 @@
+dist/
+coverage/
+.tmp/
+.tmpdir/
+node_modules/
+package-lock.json
+projects/*/public/
